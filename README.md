@@ -11,7 +11,7 @@
 ## My Progress
 
 ```text
-[███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  7 / 115 exercises (6%)
+[████████████████████████████░░░░░░░░░░░░░░░░░░░░░░] 65 / 115 exercises (57%)
 ```
 
-Last completed: **007_strings2.zig**
+Last completed: **065_builtins2.zig**
